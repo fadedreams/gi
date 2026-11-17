@@ -1,6 +1,3 @@
-.vim-bookmarks
-.nvim-registers.json
-.session.vim
 # Python-specific ignores
 *.pyc
 __pycache__/

@@ -1,6 +1,3 @@
-.vim-bookmarks
-.nvim-registers.json
-.session.vim
 # Java-specific ignores
 *.class
 *.jar

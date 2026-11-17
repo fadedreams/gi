@@ -1,5 +1,3 @@
-.vim-bookmarks
-.session.vim
 # Node.js and npm
 node_modules/
 npm-debug.log
@@ -66,4 +64,3 @@ tree.txt
 *.tmp
 temp/
 tmp/
-.nvim-registers.json

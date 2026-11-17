@@ -1,5 +1,3 @@
-.vim-bookmarks
-.session.vim
 # Terraform-specific ignores
 *.tfstate
 *.tfstate.*
@@ -63,4 +61,3 @@ tree.txt
 *.tmp
 temp/
 tmp/
-.nvim-registers.json

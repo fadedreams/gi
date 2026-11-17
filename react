@@ -1,6 +1,3 @@
-.vim-bookmarks
-.nvim-registers.json
-.session.vim
 # Node.js and npm
 node_modules/
 npm-debug.log

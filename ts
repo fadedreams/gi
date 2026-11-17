@@ -1,6 +1,3 @@
-.vim-bookmarks
-.nvim-registers.json
-.session.vim
 # TypeScript-specific ignores
 node_modules/
 dist/

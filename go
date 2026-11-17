@@ -1,6 +1,3 @@
-.vim-bookmarks
-.nvim-registers.json
-.session.vim
 # Go-specific ignores
 /bin/
 /pkg/

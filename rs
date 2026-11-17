@@ -1,6 +1,3 @@
-.vim-bookmarks
-.nvim-registers.json
-.session.vim
 # Rust-specific ignores
 /target/
 **/*.rs.bk
