@@ -55,3 +55,6 @@ dist/
 # Temporary files
 *.tmp
 *.temp
+
+.session.vim
+.nvim-registers.json

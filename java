@@ -84,3 +84,6 @@ nb-configuration.xml
 jacoco/
 *.exec
 *.ec
+
+.session.vim
+.nvim-registers.json

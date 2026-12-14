@@ -60,3 +60,6 @@ rdoc/
 spec/reports/
 test/tmp/
 test/version_tmp/
+
+.session.vim
+.nvim-registers.json

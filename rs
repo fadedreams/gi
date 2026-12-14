@@ -34,3 +34,6 @@ tree.txt
 # Documentation and other generated files
 /doc/
 *.md.bak
+
+.session.vim
+.nvim-registers.json

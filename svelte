@@ -55,3 +55,6 @@ all_exc.txt
 all_ext.txt
 all_ext_X.txt
 tree.txt
+
+.session.vim
+.nvim-registers.json

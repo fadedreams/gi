@@ -77,3 +77,6 @@ htmlcov/
 *.prof
 .cache/
 pytest_cache/
+
+.session.vim
+.nvim-registers.json

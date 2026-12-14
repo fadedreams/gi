@@ -64,3 +64,6 @@ tree.txt
 *.tmp
 temp/
 tmp/
+
+.session.vim
+.nvim-registers.json

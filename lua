@@ -78,3 +78,6 @@ Thumbs.db
 # Environment / config files (uncomment if you want to ignore them)
 # .env
 # config.lua
+
+.session.vim
+.nvim-registers.json

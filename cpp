@@ -26,3 +26,6 @@ tree.txt
 build/
 bin/
 obj
+
+.session.vim
+.nvim-registers.json

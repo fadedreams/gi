@@ -46,3 +46,6 @@ tree.txt
 *.js
 !*.config.js
 !*.d.ts
+
+.session.vim
+.nvim-registers.json

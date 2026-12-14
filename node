@@ -50,3 +50,6 @@ coverage/
 # Build output
 *.min.js
 *.map
+
+.session.vim
+.nvim-registers.json

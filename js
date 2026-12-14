@@ -47,3 +47,6 @@ tree.txt
 *.spec.js
 __tests__/
 test/
+
+.session.vim
+.nvim-registers.json

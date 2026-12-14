@@ -48,3 +48,6 @@ vendor/
 .env.development
 .env.test
 .env.production
+
+.session.vim
+.nvim-registers.json
